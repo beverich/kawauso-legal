@@ -17,9 +17,12 @@
 <p>The app communicates outside your iPhone only in these cases:</p>
 <ul>
 <li>It contacts Apple to confirm premium purchases and restores.</li>
-<li>To improve the app, it sends anonymous usage data: app launches, finishing the first-run setup, opening the premium screen, starting and completing a purchase, and device details such as the model and iOS version. It never sends whether you drank, how many drinks, dates, your goal, your reminder time or your first-run answers. We don't collect anything that identifies you, such as your name or email address.</li>
+<li>To improve the app, it sends usage data to TelemetryDeck, an analytics company: app launches, finishing the first-run setup, opening the premium screen, starting and completing a purchase, device details such as the model and iOS version, and an ID that tells one user from another. From version 1.1, this happens only if you allow it. Version 1.0 sends it without asking. Neither version sends whether you drank, how many drinks, dates, plans, your goal, your reminder time or your first-run answers. We don’t collect your name or email address. From version 1.1, Settings also has “Ad measurement”, which is off to begin with. Only if you turn it on, the app asks Apple once whether you installed it from one of our App Store ads, and sends the answer with your usage data.</li>
 </ul>
 <p>If you use iCloud Backup, your records are included in your iPhone's backup. For details, see our <a href="privacy">Privacy Policy</a> (Japanese).</p>
+
+<h2>How do I stop sending usage data?</h2>
+<p>From version 1.1, go to the app’s Settings and turn off “Share usage data” under “Usage data”. Nothing more is sent, and the app deletes the ID it used. The app works the same either way. Version 1.0 has no switch, so update to version 1.1 or later and say no when the app asks.</p>
 
 <h2>What does the app do with my sleep data from Health?</h2>
 <p>From version 1.1, if you choose "Connect to Health" in "Sleep and drinking" on the Analytics tab, the app reads your sleep from Health and shows your average sleep after drinking days and after non-drinking days. Sleep data is used for this calculation on your iPhone only; it is not stored by the app or sent anywhere.</p>
@@ -51,7 +54,7 @@
 <p>Sign in with the Apple ID you used to buy it, then tap "Restore purchases" in the app's Settings.</p>
 
 <h2>How do I delete all my data?</h2>
-<p>"Delete All Data" in the app's Settings removes your records, plans, settings, first-run answers and widget display. It does not cancel your subscription. Backups and files you have already exported are not affected.</p>
+<p>"Delete All Data" in the app's Settings removes your records, plans, settings, first-run answers and widget display. It does not cancel your subscription. Backups and files you have already exported are not affected. If you chose not to share usage data, that choice is kept. If you allowed it, the app stops sending and asks you again. Usage data already sent is not deleted.</p>
 
 <h2>I'm not getting reminders</h2>
 <p>Check that notifications are allowed in the iPhone's Settings → Notifications → カワウソと休肝日 (Kawauso), and that reminders are turned on in the app's Settings.</p>
